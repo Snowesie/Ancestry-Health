@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Minimal private browser-only DNA analysis tool." />
+    <title>Helix Minimal | DNA Analysis</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="top" class="page">
+      <header class="hero" id="upload">
+        <p class="kicker">Private DNA file preview</p>
+        <h1>Helix Minimal</h1>
+        <p class="intro">Upload a raw DNA text file. Analysis runs locally in your browser; nothing is uploaded.</p>
+
+        <label class="upload-card" for="dnaFile">
+          <input id="dnaFile" type="file" accept=".txt,.csv,.tsv,.vcf,text/plain" />
+          <span class="upload-icon">+</span>
+          <strong>Choose DNA file</strong>
+          <small>TXT, CSV, TSV, or VCF-like text up to 1 GB</small>
+        </label>
+
+        <div class="actions">
+          <button id="loadSample" class="button" type="button">Load sample</button>
+          <a class="button" href="samples/ancestrydna-test-file.txt" download>Download sample</a>
+        </div>
+      </header>
+
+      <section class="card" aria-label="Analysis status">
+        <div class="section-top">
+          <h2>Status</h2>
+          <p id="parserStatus">Awaiting upload.</p>
+        </div>
+        <div class="progress-bar"><span id="progressBar"></span></div>
+        <div class="stats">
+          <div><strong id="lineCount">0</strong><span>Lines</span></div>
+          <div><strong id="variantCount">0</strong><span>Variants</span></div>
+          <div><strong id="gcContent">0%</strong><span>GC</span></div>
+          <div><strong id="ncbiMatchCount">0</strong><span>Hits</span></div>
+        </div>
+        <ul class="insight-list" id="insightList"><li>Upload a file to begin.</li></ul>
+      </section>
+
+      <section id="results" class="card">
+        <div class="section-top split">
+          <div>
+            <p class="kicker">Results</p>
+            <h2>Matched markers</h2>
+          </div>
+          <div class="actions compact">
+            <a class="button" href="#upload">New file</a>
+            <button id="downloadResults" class="button" disabled>JSON</button>
+            <button id="downloadReport" class="button" disabled>Report</button>
+          </div>
+        </div>
+        <div class="results-summary" id="resultsSummary">No file has been parsed yet.</div>
+        <div class="table-wrap">
+          <table class="results-table">
+            <thead><tr><th>Marker</th><th>Gene</th><th>Category</th><th>Sources</th><th>Meaning</th><th>Lines</th></tr></thead>
+            <tbody id="resultsTableBody"><tr><td colspan="6">Upload a DNA file to populate results.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="categories" class="card">
+        <div class="section-top split">
+          <div>
+            <p class="kicker">Modules</p>
+            <h2>Analysis categories</h2>
+          </div>
+          <div class="toolbar"><button id="selectAll" class="button">Select all</button><button id="clearAll" class="button">Clear all</button><span id="selectedCount">0 selected</span></div>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+        <article class="category-detail" id="categoryDetail">
+          <p class="kicker">Category detail</p>
+          <h3>Select a category to view results.</h3>
+          <div id="categoryDetailBody" class="category-detail-body">No category selected yet.</div>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-top">
+          <p class="kicker">Optional</p>
+          <h2>Clinical trials</h2>
+          <p>Search relevant recruiting studies after parsing mapped findings.</p>
+        </div>
+        <div class="trial-controls"><input id="trialLocation" type="text" placeholder="Optional location" /><button id="searchTrials" class="button" disabled>Search</button></div>
+        <div id="trialResults" class="trial-results">Parse a file to enable trial searches.</div>
+      </section>
+
+      <section id="platform" class="card small-card">
+        <h2>Local use</h2>
+        <p>Run <code>python3 -m http.server 4173 --bind 0.0.0.0</code> and open <a class="local-site-link" href="http://localhost:4173"><strong id="localSiteUrl">http://localhost:4173</strong></a>.</p>
+      </section>
+
+      <section id="reference" class="card small-card">
+        <h2>Reference data</h2>
+        <div class="ncbi-status" id="ncbiStatus">Loading local reference data…</div>
+        <p>Optional database prep:</p>
+        <div class="command-list"><code>python3 download_databases.py --clinvar</code><code>python3 download_databases.py --pharmgkb</code></div>
+      </section>
+
+      <footer class="footer">Educational preview only. Not medical advice.</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

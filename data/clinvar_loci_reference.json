@@ -1,0 +1,18 @@
+{
+  "source": {
+    "name": "Compact ClinVar/NCBI locus reference seed set",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "downloadedAt": "2026-06-17",
+    "disclaimer": "Small educational locus seed set for browser preview. Coordinates are used for candidate matching and must be verified against current ClinVar/dbSNP records and the user's genome build."
+  },
+  "loci": [
+    { "rsid": "rs6025", "chromosome": "1", "positionGRCh37": 169519049, "gene": "F5", "category": "Blood & Clotting", "condition": "Factor V Leiden thrombophilia", "clinicalSignificance": "pathogenic/risk factor", "riskAllele": "A", "meaning": "Candidate Factor V Leiden locus. Positive raw-data matches should be confirmed clinically before health decisions." },
+    { "rsid": "rs1799963", "chromosome": "11", "positionGRCh37": 46761055, "gene": "F2", "category": "Blood & Clotting", "condition": "Prothrombin thrombophilia", "clinicalSignificance": "pathogenic/risk factor", "riskAllele": "A", "meaning": "Candidate prothrombin G20210A locus associated with clotting risk; requires professional confirmation." },
+    { "rsid": "rs1800562", "chromosome": "6", "positionGRCh37": 26093141, "gene": "HFE", "category": "Metabolic", "condition": "Hereditary hemochromatosis type 1", "clinicalSignificance": "pathogenic when interpreted by zygosity/context", "riskAllele": "A", "meaning": "HFE C282Y locus used in hereditary hemochromatosis evaluation; meaning depends on genotype and iron studies." },
+    { "rsid": "rs4149056", "chromosome": "12", "positionGRCh37": 21331549, "gene": "SLCO1B1", "category": "Pharmacogenomics", "condition": "Simvastatin-induced myopathy susceptibility", "clinicalSignificance": "drug response", "riskAllele": "C", "meaning": "SLCO1B1 locus relevant to statin response and myopathy risk discussions." },
+    { "rsid": "rs4244285", "chromosome": "10", "positionGRCh37": 96541616, "gene": "CYP2C19", "category": "Pharmacogenomics", "condition": "CYP2C19 poor metabolizer allele component", "clinicalSignificance": "drug response", "riskAllele": "A", "meaning": "CYP2C19 no-function allele component; validate with pharmacogenomic guidance before medication decisions." },
+    { "rsid": "rs429358", "chromosome": "19", "positionGRCh37": 45411941, "gene": "APOE", "category": "Neurological", "condition": "APOE haplotype component", "clinicalSignificance": "risk factor/haplotype component", "riskAllele": "C", "meaning": "APOE locus component; combine with rs7412 before assigning APOE haplotype context." },
+    { "rsid": "rs7412", "chromosome": "19", "positionGRCh37": 45412079, "gene": "APOE", "category": "Cardiovascular", "condition": "APOE haplotype component", "clinicalSignificance": "risk factor/haplotype component", "riskAllele": "T", "meaning": "APOE locus component; combine with rs429358 for lipid and neurological interpretation." },
+    { "rsid": "rs1801133", "chromosome": "1", "positionGRCh37": 11856378, "gene": "MTHFR", "category": "Nutrition", "condition": "Folate metabolism marker", "clinicalSignificance": "common functional variant", "riskAllele": "T", "meaning": "MTHFR C677T folate-cycle locus; not diagnostic by itself and should be interpreted with labs/context." }
+  ]
+}

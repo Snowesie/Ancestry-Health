@@ -1,0 +1,20 @@
+{
+  "source": {
+    "name": "Variant verification and proxy-note reference adapted from provided Ensembl/GWAS verification workflow",
+    "downloadedAt": "2026-06-17",
+    "disclaimer": "Browser-side verification uses local risk alleles and proxy notes only. It does not replace live Ensembl strand/allele validation."
+  },
+  "proxy_notes": {
+    "rs2395029": "Proxy marker for HLA-B*57:01.",
+    "rs4349859": "Proxy marker for HLA-B*27.",
+    "rs2844682": "Proxy marker for HLA-B*15:02.",
+    "rs3909184": "Proxy marker for HLA-B*15:02.",
+    "rs10484555": "Proxy marker for HLA-B*15:02 (tag SNP; population-dependent).",
+    "rs1061235": "Proxy marker for HLA-A*31:01.",
+    "rs9263726": "Proxy marker for HLA-B*58:01.",
+    "rs887829": "Proxy marker for UGT1A1*28."
+  },
+  "targets": [
+    "rs4988235", "rs671", "rs1815739", "rs4680", "rs429358", "rs7412", "rs1801133", "rs1801131", "rs6265", "rs9939609", "rs4149056", "rs4244285", "rs1800562", "rs6025", "rs1799963", "rs7903146", "rs738409", "rs2395029", "rs887829", "rs4349859", "rs2844682", "rs3909184", "rs10484555", "rs1061235", "rs9263726"
+  ]
+}

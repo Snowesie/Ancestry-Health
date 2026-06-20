@@ -1,0 +1,17 @@
+{
+  "source": {
+    "name": "ClinicalTrials.gov query map integrated from provided scripts",
+    "api": "https://clinicaltrials.gov/api/v2/studies",
+    "downloadedAt": "2026-06-17",
+    "disclaimer": "Trials are fetched live from ClinicalTrials.gov when the user clicks search. Availability, status, and eligibility can change."
+  },
+  "queries": {
+    "Vision": { "label": "Vision", "condition": "age-related macular degeneration", "query_term": "age-related macular degeneration", "match_categories": ["Vision & Hearing"] },
+    "Heart Health": { "label": "Heart Health", "condition": "lipoprotein(a)", "match_categories": ["Cardiovascular", "Metabolic"] },
+    "Clotting Risk": { "label": "Clotting Risk", "condition": "venous thromboembolism", "match_categories": ["Blood & Clotting"], "match_rsids": ["rs6025", "rs1799963"] },
+    "Addiction Risk": { "label": "Addiction Risk", "condition": "smoking cessation", "match_categories": ["Mental Health", "Respiratory"] },
+    "Methylation": { "label": "Methylation", "condition": "hyperhomocysteinemia", "match_categories": ["Detox & Methylation", "Nutrition"], "match_rsids": ["rs1801133", "rs1801131"] },
+    "Detox/Drug Metabolism": { "label": "Detox/Drug Metabolism", "condition": "tuberculosis", "query_term": "isoniazid pharmacogenomics", "match_categories": ["Detox & Methylation", "Pharmacogenomics"], "match_rsids": ["rs671"] },
+    "Fluoropyrimidine Toxicity": { "label": "Fluoropyrimidine Toxicity", "condition": "cancer", "query_term": "fluoropyrimidine pharmacogenomics", "match_categories": ["Cancer Risk", "Pharmacogenomics"] }
+  }
+}

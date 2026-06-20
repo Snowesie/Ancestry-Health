@@ -1,0 +1,22 @@
+{
+  "Clotting Risk": {
+    "topic": "Prothrombin G20210A / Factor V Leiden: VTE recurrence and guidance",
+    "suggested_query": "Prothrombin G20210A heterozygous recurrence VTE guideline 2024",
+    "rsids": ["rs6025", "rs1799963"]
+  },
+  "Clopidogrel Response": {
+    "topic": "CYP2C19 and clopidogrel: CPIC and clinical outcomes",
+    "suggested_query": "CPIC clopidogrel CYP2C19 update",
+    "rsids": ["rs4244285"]
+  },
+  "Statin Myopathy Risk": {
+    "topic": "SLCO1B1 and statin-associated myopathy: CPIC guidance",
+    "suggested_query": "CPIC statin SLCO1B1 guideline",
+    "rsids": ["rs4149056"]
+  },
+  "Detox/Drug Metabolism": {
+    "topic": "NAT2/ALDH2 and medication or alcohol metabolism evidence",
+    "suggested_query": "ALDH2 genotype alcohol metabolism clinical guidance",
+    "rsids": ["rs671"]
+  }
+}

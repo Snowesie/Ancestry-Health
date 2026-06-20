@@ -1,0 +1,225 @@
+{
+  "source": {
+    "name": "Local clinical marker seed set mapped to official NCBI resource routes",
+    "url": "https://www.ncbi.nlm.nih.gov/guide/data-software/",
+    "downloadedAt": "2026-06-17",
+    "disclaimer": "Educational seed data for UI triage only. It is not a medical interpretation engine and must be validated against current ClinVar, dbSNP, Gene, RefSeq, and professional guidance."
+  },
+  "markers": [
+    {
+      "rsid": "rs429358",
+      "gene": "APOE",
+      "category": "Neurological",
+      "signal": "APOE epsilon haplotype component; prioritize ClinVar/dbSNP review for neurodegenerative and lipid context.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "risk factor / haplotype component",
+      "meaning": "Part of APOE \u03b52/\u03b53/\u03b54 haplotypes. Interpret with rs7412; associated with lipid transport and Alzheimer disease risk context.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs7412",
+      "gene": "APOE",
+      "category": "Cardiovascular",
+      "signal": "APOE epsilon haplotype component; combine with rs429358 for lipid and neurological context.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "haplotype component",
+      "meaning": "Part of APOE haplotypes. Interpret with rs429358 for cardiovascular and neurological context.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs1801133",
+      "gene": "MTHFR",
+      "category": "Detox & Methylation",
+      "signal": "Common methylation-cycle variant; route to Gene/dbSNP and nutrigenomic context.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "common functional variant",
+      "meaning": "MTHFR C677T can affect folate-cycle enzyme activity; meaning depends on genotype, folate/B12 status, and clinical context.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs1801131",
+      "gene": "MTHFR",
+      "category": "Nutrition",
+      "signal": "Methylation and folate-cycle marker; pair with clinical context rather than standalone risk.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "common functional variant",
+      "meaning": "MTHFR A1298C is a folate-cycle marker; usually low standalone clinical actionability.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs6025",
+      "gene": "F5",
+      "category": "Blood & Clotting",
+      "signal": "Factor V Leiden marker; prioritize clinical review for thrombophilia context.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "pathogenic / risk allele when present",
+      "meaning": "Factor V Leiden marker associated with inherited thrombophilia; positive findings need clinician confirmation.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs1799963",
+      "gene": "F2",
+      "category": "Blood & Clotting",
+      "signal": "Prothrombin thrombophilia marker; route to ClinVar and professional interpretation.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "pathogenic / risk allele when present",
+      "meaning": "Prothrombin G20210A marker associated with increased clotting tendency; clinical confirmation is required.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs1800562",
+      "gene": "HFE",
+      "category": "Metabolic",
+      "signal": "Hemochromatosis-associated marker; review ClinVar and Gene context.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "pathogenic / risk allele when present",
+      "meaning": "HFE C282Y marker used in hereditary hemochromatosis risk evaluation; interpretation depends on zygosity and iron studies.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs4149056",
+      "gene": "SLCO1B1",
+      "category": "Pharmacogenomics",
+      "signal": "Statin transporter response marker; route to pharmacogenomic review.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "pharmacogenomic dosing marker",
+      "meaning": "SLCO1B1 transporter variant can affect statin myopathy risk and medication selection.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs4244285",
+      "gene": "CYP2C19",
+      "category": "Pharmacogenomics",
+      "signal": "CYP2C19 star-allele component; medication response context requires PGx validation.",
+      "resourceIds": [
+        "clinvar",
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "pharmacogenomic loss-of-function marker",
+      "meaning": "CYP2C19 no-function allele component; may affect response to clopidogrel and other medications.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs4988235",
+      "gene": "LCT",
+      "category": "Traits & Phenotype",
+      "signal": "Lactase persistence trait marker; phenotype category match.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "trait-associated marker",
+      "meaning": "Lactase persistence marker associated with adult lactose tolerance in many populations.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs12913832",
+      "gene": "HERC2",
+      "category": "Traits & Phenotype",
+      "signal": "Eye-color trait marker; phenotype and ancestry-context only.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "trait-associated marker",
+      "meaning": "HERC2/OCA2 region marker strongly associated with eye color variation.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs9939609",
+      "gene": "FTO",
+      "category": "Metabolic",
+      "signal": "Common metabolic/body-composition association marker; interpret as low-effect educational context.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "low-effect association marker",
+      "meaning": "FTO association marker related to body-composition tendency; not deterministic.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs7903146",
+      "gene": "TCF7L2",
+      "category": "Metabolic",
+      "signal": "Glucose regulation association marker; route to metabolic report.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "risk association marker",
+      "meaning": "TCF7L2 marker associated with type 2 diabetes susceptibility in population studies.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs671",
+      "gene": "ALDH2",
+      "category": "Detox & Methylation",
+      "signal": "Alcohol aldehyde metabolism marker; detoxification and phenotype context.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "functional metabolism marker",
+      "meaning": "ALDH2 variant affects acetaldehyde metabolism and alcohol flush response.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs1805007",
+      "gene": "MC1R",
+      "category": "Skin & Allergy",
+      "signal": "Pigmentation and sun-sensitivity context; route to trait/skin module.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "trait/risk association marker",
+      "meaning": "MC1R variant associated with pigmentation, sun sensitivity, and skin cancer risk context.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    },
+    {
+      "rsid": "rs738409",
+      "gene": "PNPLA3",
+      "category": "Kidney & Liver",
+      "signal": "Liver fat-processing association marker; route to liver module.",
+      "resourceIds": [
+        "dbsnp",
+        "gene"
+      ],
+      "clinicalSignificance": "risk association marker",
+      "meaning": "PNPLA3 marker associated with fatty liver susceptibility; lifestyle and labs matter.",
+      "evidenceLevel": "seeded from local ClinVar/NCBI route catalog; verify against current official records"
+    }
+  ]
+}

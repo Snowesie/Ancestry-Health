@@ -1,0 +1,15 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "ancestry-health"
+version = "0.1.0"
+description = "Static sci-fi DNA health explorer prototype with local NCBI-backed preview data."
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["dna", "genomics", "health", "static-site", "ncbi"]
+
+[project.urls]
+Homepage = "http://localhost:4173"

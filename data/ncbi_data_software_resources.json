@@ -1,0 +1,58 @@
+{
+  "source": {
+    "name": "NCBI Data & Software guide",
+    "url": "https://www.ncbi.nlm.nih.gov/guide/data-software/",
+    "downloadedAt": "2026-06-17",
+    "note": "Compact local metadata catalog derived from NCBI's Data & Software guide so the UI can explain which official NCBI resources support each insight pathway without bundling multi-gigabyte public datasets."
+  },
+  "resources": [
+    {
+      "id": "clinvar",
+      "name": "ClinVar Data",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/",
+      "purpose": "Clinical significance, condition assertions, review status, and variant-level evidence summaries.",
+      "bestFor": ["Rare Disease Flags", "Cancer Risk", "Cardiovascular", "Carrier Status"]
+    },
+    {
+      "id": "dbsnp",
+      "name": "dbSNP",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/snp/",
+      "purpose": "rsID normalization, submitted SNP records, alleles, and variant identity checks.",
+      "bestFor": ["Traits & Phenotype", "Ancestry & Population", "Pharmacogenomics"]
+    },
+    {
+      "id": "gene",
+      "name": "NCBI Gene",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/gene/",
+      "purpose": "Gene identifiers, aliases, summaries, references, and gene-to-publication context.",
+      "bestFor": ["Neurological", "Metabolic", "Hormonal & Endocrine", "Nutrition"]
+    },
+    {
+      "id": "refseq",
+      "name": "RefSeq",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/refseq/",
+      "purpose": "Reference nucleotide and protein sequences used for stable coordinate and transcript context.",
+      "bestFor": ["Cancer Risk", "Rare Disease Flags", "Kidney & Liver", "Vision & Hearing"]
+    },
+    {
+      "id": "blast",
+      "name": "BLAST Databases",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/blast/db/",
+      "purpose": "Pre-formatted sequence databases for sequence-similarity checks with local BLAST tools.",
+      "bestFor": ["Ancestry & Population", "Respiratory", "Digestive & Microbiome"]
+    },
+    {
+      "id": "cdd",
+      "name": "Conserved Domain Database",
+      "type": "download",
+      "officialUrl": "https://ftp.ncbi.nlm.nih.gov/pub/mmdb/cdd/",
+      "purpose": "Conserved protein domains, PSSMs, annotations, and functional domain context.",
+      "bestFor": ["Metabolic", "Detox & Methylation", "Fitness & Recovery"]
+    }
+  ]
+}

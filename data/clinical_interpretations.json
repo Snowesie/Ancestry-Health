@@ -1,0 +1,18 @@
+{
+  "source": "Clinical interpretation guardrails adapted from the provided DNA Analysis Pipeline notes.",
+  "guardrails": [
+    "This is screening-level education, not diagnosis or medical advice.",
+    "Confirm actionable pharmacogenomic and disease-risk findings with clinical-grade testing.",
+    "HLA proxy SNPs are ancestry-dependent tags and require clinical HLA typing before decisions.",
+    "CYP2D6 metabolizer phenotype cannot be assigned from SNP-array data alone because CNVs are important.",
+    "GWAS/common risk loci often have small effect sizes and should contextualize, not determine, risk."
+  ],
+  "interpretations": {
+    "APOE": "Interpret rs429358 and rs7412 together before assigning APOE haplotype context.",
+    "CYP2C19": "Medication response markers should be verified with clinical pharmacogenomic guidance before treatment changes.",
+    "SLCO1B1": "Statin myopathy risk markers can inform clinician-guided medication selection after confirmation.",
+    "F5": "Factor V Leiden screening hits require confirmatory clinical testing and personal/family history review.",
+    "F2": "Prothrombin thrombophilia screening hits require confirmatory testing before clinical action.",
+    "MTHFR": "MTHFR variants should not be over-interpreted without folate/B12 status and clinical context."
+  }
+}
